@@ -1,0 +1,27 @@
+{
+  "name": "air-piano-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "echo 'No build step required for this app'"
+  },
+  "keywords": [
+    "piano",
+    "gesture",
+    "mobile",
+    "mediapipe"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Gesture-based virtual piano mobile app",
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/cli": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "@mediapipe/camera_utils": "^0.3.1675466862",
+    "@mediapipe/drawing_utils": "^0.3.1675466124",
+    "@mediapipe/hands": "^0.4.1675469240",
+    "@mediapipe/pose": "^0.5.1675469404"
+  }
+}

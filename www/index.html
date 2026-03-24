@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air Piano - Gesture-Based Virtual Piano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Air Piano</h1>
+    <div class="controls">
+        <button id="piano-btn" class="instrument-btn active">🎹 Air Piano</button>
+    </div>
+    <div class="container">
+        <video id="video" autoplay muted></video>
+        <canvas id="canvas"></canvas>
+        <canvas id="instrument-canvas" class="instrument-overlay"></canvas>
+    </div>
+    <div id="instructions" class="instructions">
+        <p>Left hand: A,B,C,D | Right hand: E,F,G,A - Pinch thumb with fingers</p>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
