@@ -1,5 +1,5 @@
 # Air Piano App
-> Updated by AbhishekBichare
+> 🎵 Play the piano in the air using your device's camera and hand gestures.
 
 A gesture-based virtual piano mobile app that uses MediaPipe for hand gesture recognition to play piano notes.
 

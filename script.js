@@ -1,4 +1,4 @@
-// Updated by AbhishekBichare
+// Core application logic for Air Piano: Handles MediaPipe gesture recognition, audio synthesis, and canvas rendering.
 // Audio Context and Sound Generation
 class AudioEngine {
     constructor() {
