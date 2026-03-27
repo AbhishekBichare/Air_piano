@@ -1,4 +1,5 @@
 # Air Piano App
+> Updated by AbhishekBichare
 
 A gesture-based virtual piano mobile app that uses MediaPipe for hand gesture recognition to play piano notes.
 
@@ -27,8 +28,8 @@ This innovative app transforms your mobile device into a virtual piano that resp
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/aayushbodkhe/Air_piano_APP.git
-   cd Air_piano_APP
+   git clone https://github.com/AbhishekBichare/Air_piano.git
+   cd Air_piano
    ```
 
 2. **Install dependencies**:
